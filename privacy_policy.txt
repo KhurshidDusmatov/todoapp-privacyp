@@ -1,0 +1,41 @@
+Privacy Policy for My Todos
+
+Effective date: 05.02.2026
+
+My Todos (“we”, “our”, or “us”) respects your privacy. This Privacy Policy explains how we collect, use, and protect your information when you use our mobile application My Todos.
+
+1. Information We Collect
+   My Todos is designed to help you manage your personal tasks. We do not collect or store any personal information on our servers.
+   All tasks, notes, and data you enter in the app are stored locally on your device.
+
+If in the future the app integrates third-party services (such as analytics or cloud sync), this policy will be updated accordingly.
+
+2. How We Use Information
+   The information you enter in the app is used only to provide the core functionality of My Todos (task management, reminders, etc.).
+   We do not use your data for advertising, marketing, or profiling purposes.
+
+3. Data Storage and Security
+   All data is stored locally on your device.
+   We take reasonable measures to protect your data, but please note that no method of electronic storage is 100% secure.
+
+4. Third-Party Services
+   Currently, My Todos does not share your personal data with any third-party services.
+   If third-party services are added in the future, this Privacy Policy will be updated and you will be informed.
+
+5. Children’s Privacy
+   My Todos does not knowingly collect any personal information from children under the age of 13.
+   If you believe that a child has provided personal information through the app, please contact us so we can take appropriate action.
+
+6. Changes to This Privacy Policy
+   We may update this Privacy Policy from time to time.
+   Any changes will be posted within the app or on the app store listing.
+
+7. Contact Us
+   If you have any questions or concerns about this Privacy Policy, please contact us:
+
+Phone: +998 90 906 66 28
+Email: [info@progress-solution.uz](mailto:info@progress-solution.uz)
+
+---
+
+This Privacy Policy applies only to the My Todos mobile application.
